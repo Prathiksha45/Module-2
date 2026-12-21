@@ -15,7 +15,8 @@ b = bin(a)
 print("Binary representation:", b)
 ```
 ## Output
-![Uploading Screenshot 2026-12-21 104315.png…]()
+
+<img width="1372" height="357" alt="Screenshot 2026-12-21 104315" src="https://github.com/user-attachments/assets/da932971-b833-4199-87af-3a3dcc48c8b4" />
 
 ## Result
 Thus, the Python program to convert the decimal number 16 into its binary representation using the built-in bin() function was executed successfully.

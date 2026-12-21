@@ -16,7 +16,6 @@ print("Binary representation:", b)
 ```
 
 ## Output
-
 ![Uploading Screenshot 2026-12-21 104315.png…]()
 
 ## Result
